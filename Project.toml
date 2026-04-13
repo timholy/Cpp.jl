@@ -1,0 +1,10 @@
+name = "Cpp"
+uuid = "618f54b7-617a-4e39-bb34-355dcece1de5"
+version = "0.1.0"
+authors = ["Timothy E. Holy <tim.holy@gmail.com>", "Fumiya Funatsu <funatsu.fumiya@gmail.com>"]
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+
+[compat]
+Libdl = "1.11.0"
